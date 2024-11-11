@@ -1,5 +1,7 @@
 ## 🚀 Future Improvements
 
+These points are planned for the incremental improvement of the project:
+
 ### 1. 🔄 Pipeline Enhancements
 - **Automated Model Retraining**
   - Implement drift detection
