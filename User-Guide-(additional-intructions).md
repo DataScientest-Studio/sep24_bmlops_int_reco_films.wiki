@@ -1,4 +1,4 @@
-Here you will find additional information that can help you to use the individual components in the project.
+Here you will find additional information that can help you to use the individual components in the project:
 
 #### 1. Data Pipeline Operations
 
