@@ -4,4 +4,4 @@ Here you can find additional information about our project:
 
 * A
 * B
-* C
+* [🚀 Future Improvements](https://github.com/DataScientest-Studio/sep24_bmlops_int_reco_films/wiki/%F0%9F%9A%80-Future-Improvements)
